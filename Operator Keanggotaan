@@ -1,0 +1,27 @@
+perusahaan = ' Microsoft '
+list_pulau = [ 'Jawa', 'Sumatra', 'Sulawesi']
+
+Mahasiswa = {
+    'nama' : 'Julianti',
+    'asal' : 'Saing'
+}
+
+print(
+    "Apakah 'c' ada di variabel perusahaan?",
+'c' in perusahaan
+
+)
+print(
+    "Apakah 'Z' tidak ada di variabel perusahaan?",
+    'c' not in perusahaan
+)
+
+print(
+    "Apakah 'Madura' tidak ada di variabel list_pulau?",
+    'Madura' not in perusahaan
+
+)
+print(
+    "Apakah atribut 'nama' ada di variabel mahasiswa?",
+    'nama'  in Mahasiswa
+)
